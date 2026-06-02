@@ -1,0 +1,24 @@
+basePath: /api/v1
+host: localhost:8080
+info:
+  contact: {}
+  title: Mile Tree Service API
+  version: "1.0"
+paths:
+  /test/:
+    get:
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            additionalProperties:
+              type: string
+            type: object
+      summary: Test service health response
+      tags:
+      - test
+schemes:
+- http
+swagger: "2.0"
